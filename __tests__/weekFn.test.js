@@ -6,7 +6,7 @@ describe("weekFn", () => {
     expect(weekFn(2)).toBe("Вівторок");
     expect(weekFn(3)).toBe("Середа");
     expect(weekFn(4)).toBe("Четвер");
-    expect(weekFn(5)).toBe("П\"ятниця");
+    expect(weekFn(5)).toBe("П\'ятниця");
     expect(weekFn(6)).toBe("Субота");
     expect(weekFn(7)).toBe("Неділя");
   });
